@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: 50px auto 100px;
+    grid-template-areas: "a a"
+        "b c"
+        "d d";
+}
+
+nav {
+    grid-area: a;
+    
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    padding: 0 20px;
+    background-color: rgb(4, 0, 255);
+    justify-content: space-evenly;
+    
+
+}
+
+.navegacion{
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: end;
+    
+}
+
+nav h1{
+    color: silver;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+nav a{
+    text-decoration: none;
+    color: gold;
+     
+    font-weight: bold;
+    font-size: 24px;
+}
+
+aside {
+    grid-area: b;
+    background-color: silver;
+    display: flex;
+    flex-direction: column;
+    color:white;
+    padding-left: 13%;
+    padding-top: 10px;
+    gap: 10px;
+}
+
+aside ul{
+    padding-left: 20%;
+}
+
+main {
+    grid-area: c;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 10px;
+
+
+}
+
+.main-tarjetas {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px;
+    padding: 10px; */
+    min-height: 200px;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+
+}
+
+.main-img{
+    width: 100%;
+    height: 133px;
+    background-color: lightgray;
+ 
+}
+
+.main-comprar {
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 18px;   
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+
+
+footer {
+    grid-area: d;
+    background-color: rgb(4, 0, 255);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
